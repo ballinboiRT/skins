@@ -1,5 +1,5 @@
 {
-  "updated": "Nov 25, 2026 at 11:05 AM",
+  "updated": "Nov 27, 2026 at 03:29 PM",
   "people": [
     {
       "name": "Nuney",
@@ -7,7 +7,7 @@
         {
           "team": "Sacramento Kings",
           "stat": "Losses",
-          "value": 15
+          "value": 16
         },
         {
           "team": "Boston Celtics",
@@ -17,12 +17,12 @@
         {
           "team": "Philadelphia 76ers",
           "stat": "Wins",
-          "value": 14
+          "value": 15
         },
         {
           "team": "Charlotte Hornets",
           "stat": "Losses",
-          "value": 12
+          "value": 13
         },
         {
           "team": "Golden State Warriors",
@@ -30,13 +30,13 @@
           "value": 8
         }
       ],
-      "total": 61
+      "total": 64
     },
     {
       "name": "Mickey",
       "teams": [
         {
-          "team": "Brooklyn Nets",
+          "team": "Charlotte Hornets",
           "stat": "Losses",
           "value": 13
         },
@@ -105,7 +105,7 @@
         {
           "team": "New York Knicks",
           "stat": "Wins",
-          "value": 11
+          "value": 12
         },
         {
           "team": "Detroit Pistons",
@@ -123,7 +123,7 @@
           "value": 11
         }
       ],
-      "total": 58
+      "total": 59
     },
     {
       "name": "RT",
@@ -131,17 +131,17 @@
         {
           "team": "Milwaukee Bucks",
           "stat": "Losses",
-          "value": 16
+          "value": 17
         },
         {
           "team": "LA Clippers",
           "stat": "Losses",
-          "value": 12
+          "value": 13
         },
         {
           "team": "Houston Rockets",
           "stat": "Wins",
-          "value": 13
+          "value": 14
         },
         {
           "team": "Toronto Raptors",
@@ -151,10 +151,10 @@
         {
           "team": "Phoenix Suns",
           "stat": "Losses",
-          "value": 7
+          "value": 8
         }
       ],
-      "total": 54
+      "total": 58
     },
     {
       "name": "John",
@@ -172,7 +172,7 @@
         {
           "team": "Minnesota Timberwolves",
           "stat": "Wins",
-          "value": 13
+          "value": 14
         },
         {
           "team": "Indiana Pacers",
@@ -185,7 +185,7 @@
           "value": 6
         }
       ],
-      "total": 50
+      "total": 51
     }
   ]
 }
