@@ -1,5 +1,5 @@
 {
-  "updated": "Nov 23, 2026 at 09:47 PM",
+  "updated": "Nov 27, 2026 at 03:29 PM",
   "people": [
     {
       "name": "Mickey",
@@ -22,10 +22,10 @@
         {
           "team": "Pittsburgh Steelers",
           "stat": "Wins",
-          "value": 6
+          "value": 7
         }
       ],
-      "total": 26
+      "total": 27
     },
     {
       "name": "John",
@@ -59,12 +59,12 @@
         {
           "team": "Los Angeles Rams",
           "stat": "Wins",
-          "value": 6
+          "value": 7
         },
         {
           "team": "Philadelphia Eagles",
           "stat": "Wins",
-          "value": 3
+          "value": 4
         },
         {
           "team": "San Francisco 49ers",
@@ -77,7 +77,7 @@
           "value": 7
         }
       ],
-      "total": 25
+      "total": 27
     },
     {
       "name": "Jared",
@@ -126,10 +126,10 @@
         {
           "team": "Chicago Bears",
           "stat": "Wins",
-          "value": 8
+          "value": 9
         }
       ],
-      "total": 25
+      "total": 26
     },
     {
       "name": "Daniel",
@@ -189,7 +189,7 @@
         {
           "team": "Buffalo Bills",
           "stat": "Wins",
-          "value": 9
+          "value": 10
         },
         {
           "team": "Tennessee Titans",
@@ -207,7 +207,7 @@
           "value": 3
         }
       ],
-      "total": 24
+      "total": 25
     }
   ]
 }
