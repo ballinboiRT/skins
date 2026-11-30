@@ -1,5 +1,5 @@
 {
-  "updated": "Nov 27, 2026 at 03:29 PM",
+  "updated": "Nov 29, 2026 at 08:26 PM",
   "people": [
     {
       "name": "Mickey",
@@ -7,17 +7,17 @@
         {
           "team": "Arizona Cardinals",
           "stat": "Losses",
-          "value": 8
+          "value": 9
         },
         {
           "team": "New Orleans Saints",
           "stat": "Losses",
-          "value": 7
+          "value": 8
         },
         {
           "team": "New England Patriots",
           "stat": "Wins",
-          "value": 5
+          "value": 6
         },
         {
           "team": "Pittsburgh Steelers",
@@ -25,7 +25,7 @@
           "value": 7
         }
       ],
-      "total": 27
+      "total": 30
     },
     {
       "name": "John",
@@ -33,7 +33,7 @@
         {
           "team": "Miami Dolphins",
           "stat": "Losses",
-          "value": 9
+          "value": 10
         },
         {
           "team": "Los Angeles Chargers",
@@ -51,7 +51,7 @@
           "value": 3
         }
       ],
-      "total": 18
+      "total": 19
     },
     {
       "name": "Paul I",
@@ -69,15 +69,15 @@
         {
           "team": "San Francisco 49ers",
           "stat": "Wins",
-          "value": 9
+          "value": 10
         },
         {
           "team": "Jacksonville Jaguars",
           "stat": "Wins",
-          "value": 7
+          "value": 8
         }
       ],
-      "total": 27
+      "total": 29
     },
     {
       "name": "Jared",
@@ -85,12 +85,12 @@
         {
           "team": "Cleveland Browns",
           "stat": "Losses",
-          "value": 4
+          "value": 5
         },
         {
           "team": "Houston Texans",
           "stat": "Wins",
-          "value": 4
+          "value": 5
         },
         {
           "team": "Denver Broncos",
@@ -103,7 +103,7 @@
           "value": 6
         }
       ],
-      "total": 22
+      "total": 24
     },
     {
       "name": "Bogo",
@@ -121,7 +121,7 @@
         {
           "team": "Cincinnati Bengals",
           "stat": "Wins",
-          "value": 7
+          "value": 8
         },
         {
           "team": "Chicago Bears",
@@ -129,7 +129,7 @@
           "value": 9
         }
       ],
-      "total": 26
+      "total": 27
     },
     {
       "name": "Daniel",
@@ -168,7 +168,7 @@
         {
           "team": "Atlanta Falcons",
           "stat": "Losses",
-          "value": 7
+          "value": 8
         },
         {
           "team": "Washington Commanders",
@@ -181,7 +181,7 @@
           "value": 8
         }
       ],
-      "total": 28
+      "total": 29
     },
     {
       "name": "Ryan T",
@@ -194,7 +194,7 @@
         {
           "team": "Tennessee Titans",
           "stat": "Losses",
-          "value": 9
+          "value": 10
         },
         {
           "team": "New York Giants",
@@ -207,7 +207,7 @@
           "value": 3
         }
       ],
-      "total": 25
+      "total": 26
     }
   ]
 }
