@@ -1,5 +1,5 @@
 {
-  "updated": "Dec 01, 2026 at 01:25 PM",
+  "updated": "Dec 01, 2026 at 10:54 PM",
   "people": [
     {
       "name": "Nuney",
@@ -17,7 +17,7 @@
         {
           "team": "Philadelphia 76ers",
           "stat": "Wins",
-          "value": 16
+          "value": 17
         },
         {
           "team": "Charlotte Hornets",
@@ -27,10 +27,10 @@
         {
           "team": "Golden State Warriors",
           "stat": "Losses",
-          "value": 9
+          "value": 10
         }
       ],
-      "total": 70
+      "total": 72
     },
     {
       "name": "Mickey",
@@ -48,7 +48,7 @@
         {
           "team": "Memphis Grizzlies",
           "stat": "Losses",
-          "value": 6
+          "value": 7
         },
         {
           "team": "Utah Jazz",
@@ -61,7 +61,7 @@
           "value": 9
         }
       ],
-      "total": 59
+      "total": 60
     },
     {
       "name": "Jared",
@@ -115,7 +115,7 @@
         {
           "team": "Miami Heat",
           "stat": "Wins",
-          "value": 12
+          "value": 13
         },
         {
           "team": "Atlanta Hawks",
@@ -123,7 +123,7 @@
           "value": 13
         }
       ],
-      "total": 67
+      "total": 68
     },
     {
       "name": "RT",
@@ -141,7 +141,7 @@
         {
           "team": "Houston Rockets",
           "stat": "Wins",
-          "value": 16
+          "value": 17
         },
         {
           "team": "Toronto Raptors",
@@ -151,10 +151,10 @@
         {
           "team": "Phoenix Suns",
           "stat": "Losses",
-          "value": 10
+          "value": 11
         }
       ],
-      "total": 67
+      "total": 69
     },
     {
       "name": "John",
@@ -172,20 +172,20 @@
         {
           "team": "Minnesota Timberwolves",
           "stat": "Wins",
-          "value": 15
+          "value": 16
         },
         {
           "team": "Indiana Pacers",
           "stat": "Wins",
-          "value": 6
+          "value": 7
         },
         {
           "team": "Portland Trail Blazers",
           "stat": "Losses",
-          "value": 6
+          "value": 7
         }
       ],
-      "total": 54
+      "total": 57
     }
   ]
 }
