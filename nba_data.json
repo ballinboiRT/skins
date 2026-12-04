@@ -1,5 +1,5 @@
 {
-  "updated": "Dec 01, 2026 at 10:54 PM",
+  "updated": "Dec 03, 2026 at 04:40 PM",
   "people": [
     {
       "name": "Nuney",
@@ -7,22 +7,22 @@
         {
           "team": "Sacramento Kings",
           "stat": "Losses",
-          "value": 18
+          "value": 19
         },
         {
           "team": "Boston Celtics",
           "stat": "Wins",
-          "value": 13
+          "value": 14
         },
         {
           "team": "Philadelphia 76ers",
           "stat": "Wins",
-          "value": 17
+          "value": 18
         },
         {
           "team": "Charlotte Hornets",
           "stat": "Losses",
-          "value": 14
+          "value": 15
         },
         {
           "team": "Golden State Warriors",
@@ -30,13 +30,13 @@
           "value": 10
         }
       ],
-      "total": 72
+      "total": 76
     },
     {
       "name": "Mickey",
       "teams": [
         {
-          "team": "Brooklyn Nets",
+          "team": "Charlotte Hornets",
           "stat": "Losses",
           "value": 15
         },
@@ -48,7 +48,7 @@
         {
           "team": "Memphis Grizzlies",
           "stat": "Losses",
-          "value": 7
+          "value": 8
         },
         {
           "team": "Utah Jazz",
@@ -58,10 +58,10 @@
         {
           "team": "Orlando Magic",
           "stat": "Wins",
-          "value": 9
+          "value": 10
         }
       ],
-      "total": 60
+      "total": 62
     },
     {
       "name": "Jared",
@@ -74,7 +74,7 @@
         {
           "team": "New Orleans Pelicans",
           "stat": "Losses",
-          "value": 15
+          "value": 16
         },
         {
           "team": "Cleveland Cavaliers",
@@ -84,7 +84,7 @@
         {
           "team": "Dallas Mavericks",
           "stat": "Losses",
-          "value": 8
+          "value": 9
         },
         {
           "team": "Washington Wizards",
@@ -92,7 +92,7 @@
           "value": 14
         }
       ],
-      "total": 57
+      "total": 59
     },
     {
       "name": "Bogo",
@@ -100,7 +100,7 @@
         {
           "team": "San Antonio Spurs",
           "stat": "Wins",
-          "value": 17
+          "value": 18
         },
         {
           "team": "New York Knicks",
@@ -110,7 +110,7 @@
         {
           "team": "Detroit Pistons",
           "stat": "Wins",
-          "value": 13
+          "value": 14
         },
         {
           "team": "Miami Heat",
@@ -123,7 +123,7 @@
           "value": 13
         }
       ],
-      "total": 68
+      "total": 70
     },
     {
       "name": "RT",
@@ -136,7 +136,7 @@
         {
           "team": "LA Clippers",
           "stat": "Losses",
-          "value": 15
+          "value": 16
         },
         {
           "team": "Houston Rockets",
@@ -154,7 +154,7 @@
           "value": 11
         }
       ],
-      "total": 69
+      "total": 70
     },
     {
       "name": "John",
@@ -167,17 +167,17 @@
         {
           "team": "Los Angeles Lakers",
           "stat": "Wins",
-          "value": 16
+          "value": 17
         },
         {
           "team": "Minnesota Timberwolves",
           "stat": "Wins",
-          "value": 16
+          "value": 17
         },
         {
           "team": "Indiana Pacers",
           "stat": "Wins",
-          "value": 7
+          "value": 8
         },
         {
           "team": "Portland Trail Blazers",
@@ -185,7 +185,7 @@
           "value": 7
         }
       ],
-      "total": 57
+      "total": 60
     }
   ]
 }
