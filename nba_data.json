@@ -1,5 +1,5 @@
 {
-  "updated": "Dec 03, 2026 at 04:40 PM",
+  "updated": "Dec 04, 2026 at 11:15 PM",
   "people": [
     {
       "name": "Nuney",
@@ -43,7 +43,7 @@
         {
           "team": "Chicago Bulls",
           "stat": "Losses",
-          "value": 12
+          "value": 13
         },
         {
           "team": "Memphis Grizzlies",
@@ -53,7 +53,7 @@
         {
           "team": "Utah Jazz",
           "stat": "Losses",
-          "value": 17
+          "value": 18
         },
         {
           "team": "Orlando Magic",
@@ -61,7 +61,7 @@
           "value": 10
         }
       ],
-      "total": 62
+      "total": 64
     },
     {
       "name": "Jared",
@@ -79,20 +79,20 @@
         {
           "team": "Cleveland Cavaliers",
           "stat": "Wins",
-          "value": 9
+          "value": 10
         },
         {
           "team": "Dallas Mavericks",
           "stat": "Losses",
-          "value": 9
+          "value": 10
         },
         {
           "team": "Washington Wizards",
           "stat": "Losses",
-          "value": 14
+          "value": 15
         }
       ],
-      "total": 59
+      "total": 62
     },
     {
       "name": "Bogo",
@@ -100,7 +100,7 @@
         {
           "team": "San Antonio Spurs",
           "stat": "Wins",
-          "value": 18
+          "value": 19
         },
         {
           "team": "New York Knicks",
@@ -115,15 +115,15 @@
         {
           "team": "Miami Heat",
           "stat": "Wins",
-          "value": 13
+          "value": 14
         },
         {
           "team": "Atlanta Hawks",
           "stat": "Wins",
-          "value": 13
+          "value": 14
         }
       ],
-      "total": 70
+      "total": 73
     },
     {
       "name": "RT",
