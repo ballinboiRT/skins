@@ -1,5 +1,5 @@
 {
-  "updated": "Dec 06, 2026 at 01:46 PM",
+  "updated": "Dec 06, 2026 at 10:38 PM",
   "people": [
     {
       "name": "Mickey",
@@ -17,15 +17,15 @@
         {
           "team": "New England Patriots",
           "stat": "Wins",
-          "value": 6
+          "value": 7
         },
         {
           "team": "Pittsburgh Steelers",
           "stat": "Wins",
-          "value": 7
+          "value": 8
         }
       ],
-      "total": 31
+      "total": 33
     },
     {
       "name": "John",
@@ -33,7 +33,7 @@
         {
           "team": "Miami Dolphins",
           "stat": "Losses",
-          "value": 10
+          "value": 11
         },
         {
           "team": "Los Angeles Chargers",
@@ -51,7 +51,7 @@
           "value": 4
         }
       ],
-      "total": 20
+      "total": 21
     },
     {
       "name": "Paul I",
@@ -95,7 +95,7 @@
         {
           "team": "Denver Broncos",
           "stat": "Wins",
-          "value": 8
+          "value": 9
         },
         {
           "team": "Green Bay Packers",
@@ -103,7 +103,7 @@
           "value": 7
         }
       ],
-      "total": 25
+      "total": 26
     },
     {
       "name": "Bogo",
@@ -147,7 +147,7 @@
         {
           "team": "Carolina Panthers",
           "stat": "Losses",
-          "value": 5
+          "value": 6
         },
         {
           "team": "Indianapolis Colts",
@@ -155,7 +155,7 @@
           "value": 3
         }
       ],
-      "total": 24
+      "total": 25
     },
     {
       "name": "Ryan N",
