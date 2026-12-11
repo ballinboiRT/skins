@@ -1,5 +1,5 @@
 {
-  "updated": "Dec 06, 2026 at 10:38 PM",
+  "updated": "Dec 10, 2026 at 08:41 PM",
   "people": [
     {
       "name": "Mickey",
@@ -116,7 +116,7 @@
         {
           "team": "Seattle Seahawks",
           "stat": "Wins",
-          "value": 6
+          "value": 7
         },
         {
           "team": "Cincinnati Bengals",
@@ -129,7 +129,7 @@
           "value": 10
         }
       ],
-      "total": 28
+      "total": 29
     },
     {
       "name": "Daniel",
