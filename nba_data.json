@@ -1,5 +1,5 @@
 {
-  "updated": "Dec 10, 2026 at 10:02 PM",
+  "updated": "Dec 10, 2026 at 10:55 PM",
   "people": [
     {
       "name": "Nuney",
@@ -136,12 +136,12 @@
         {
           "team": "LA Clippers",
           "stat": "Losses",
-          "value": 17
+          "value": 18
         },
         {
           "team": "Houston Rockets",
           "stat": "Wins",
-          "value": 18
+          "value": 19
         },
         {
           "team": "Toronto Raptors",
@@ -154,7 +154,7 @@
           "value": 13
         }
       ],
-      "total": 78
+      "total": 80
     },
     {
       "name": "John",
