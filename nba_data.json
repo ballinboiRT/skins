@@ -1,5 +1,5 @@
 {
-  "updated": "Dec 13, 2026 at 06:36 PM",
+  "updated": "Dec 13, 2026 at 11:41 PM",
   "people": [
     {
       "name": "Nuney",
@@ -7,7 +7,7 @@
         {
           "team": "Sacramento Kings",
           "stat": "Losses",
-          "value": 20
+          "value": 21
         },
         {
           "team": "Boston Celtics",
@@ -30,7 +30,7 @@
           "value": 10
         }
       ],
-      "total": 82
+      "total": 83
     },
     {
       "name": "Mickey",
@@ -100,7 +100,7 @@
         {
           "team": "San Antonio Spurs",
           "stat": "Wins",
-          "value": 20
+          "value": 21
         },
         {
           "team": "New York Knicks",
@@ -123,7 +123,7 @@
           "value": 15
         }
       ],
-      "total": 79
+      "total": 80
     },
     {
       "name": "RT",
@@ -136,7 +136,7 @@
         {
           "team": "LA Clippers",
           "stat": "Losses",
-          "value": 18
+          "value": 19
         },
         {
           "team": "Houston Rockets",
@@ -154,7 +154,7 @@
           "value": 14
         }
       ],
-      "total": 82
+      "total": 83
     },
     {
       "name": "John",
