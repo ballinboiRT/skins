@@ -1,5 +1,5 @@
 {
-  "updated": "Dec 13, 2026 at 06:36 PM",
+  "updated": "Dec 13, 2026 at 11:41 PM",
   "people": [
     {
       "name": "Mickey",
@@ -189,7 +189,7 @@
         {
           "team": "Buffalo Bills",
           "stat": "Wins",
-          "value": 10
+          "value": 11
         },
         {
           "team": "Tennessee Titans",
@@ -207,7 +207,7 @@
           "value": 3
         }
       ],
-      "total": 29
+      "total": 30
     }
   ]
 }
