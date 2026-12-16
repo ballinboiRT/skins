@@ -1,5 +1,5 @@
 {
-  "updated": "Dec 15, 2026 at 07:20 AM",
+  "updated": "Dec 15, 2026 at 10:30 PM",
   "people": [
     {
       "name": "Nuney",
@@ -100,7 +100,7 @@
         {
           "team": "San Antonio Spurs",
           "stat": "Wins",
-          "value": 21
+          "value": 22
         },
         {
           "team": "New York Knicks",
@@ -123,7 +123,7 @@
           "value": 15
         }
       ],
-      "total": 82
+      "total": 83
     },
     {
       "name": "RT",
