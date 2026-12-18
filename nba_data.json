@@ -1,5 +1,5 @@
 {
-  "updated": "Dec 17, 2026 at 03:42 PM",
+  "updated": "Dec 18, 2026 at 11:01 AM",
   "people": [
     {
       "name": "Nuney",
@@ -17,7 +17,7 @@
         {
           "team": "Philadelphia 76ers",
           "stat": "Wins",
-          "value": 18
+          "value": 19
         },
         {
           "team": "Charlotte Hornets",
@@ -30,7 +30,7 @@
           "value": 12
         }
       ],
-      "total": 88
+      "total": 89
     },
     {
       "name": "Mickey",
@@ -84,7 +84,7 @@
         {
           "team": "Dallas Mavericks",
           "stat": "Losses",
-          "value": 10
+          "value": 11
         },
         {
           "team": "Washington Wizards",
@@ -92,7 +92,7 @@
           "value": 18
         }
       ],
-      "total": 73
+      "total": 74
     },
     {
       "name": "Bogo",
@@ -120,10 +120,10 @@
         {
           "team": "Atlanta Hawks",
           "stat": "Wins",
-          "value": 15
+          "value": 16
         }
       ],
-      "total": 85
+      "total": 86
     },
     {
       "name": "RT",
