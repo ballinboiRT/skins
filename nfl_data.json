@@ -1,5 +1,5 @@
 {
-  "updated": "Dec 15, 2026 at 07:20 AM",
+  "updated": "Dec 18, 2026 at 11:01 AM",
   "people": [
     {
       "name": "Mickey",
@@ -69,7 +69,7 @@
         {
           "team": "San Francisco 49ers",
           "stat": "Wins",
-          "value": 12
+          "value": 13
         },
         {
           "team": "Jacksonville Jaguars",
@@ -77,7 +77,7 @@
           "value": 9
         }
       ],
-      "total": 32
+      "total": 33
     },
     {
       "name": "Jared",
